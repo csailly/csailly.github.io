@@ -28,10 +28,14 @@
             "Nest JS",
             "Node JS",
             "PlantUML",
+            "Spec Driven Development",
             "Redis",
             "Terraform"
           ],
-          "intro": "Au sein du domaine logistique, reprise et transformation d'une application de gestion de rendez-vous pour les fournisseurs et transporteurs.",
+          "intro": [
+            "Au sein du domaine logistique et transport, reprise et transformation d'une application de gestion de rendez-vous pour les fournisseurs et transporteurs à destination des différentes BUs internationales du groupe Adeo (Leroy Merlin, Bricoman, ...)",
+            "Refactorisation des différents microservices en monolithe au moyen du DDD, de l'architecture hexagonale, et de CQRS"
+          ],
           "tasks": [
             "Tech Lead sur la partie backend - 3 développeurs",
             "Replatforming de l'application",
@@ -46,7 +50,8 @@
             "Suivi et optimisation de la performance de l'application",
             "Création des schémas d'architecture C4",
             "Gestion de l'infrastructure au moyen de Terraform et GKE",
-            "Mise en place des tests fonctionnels et d'intégration au moyen de Cucumber et Gherkin"
+            "Mise en place des tests fonctionnels et d'intégration au moyen de Cucumber et Gherkin",
+            "Mise en place de l'agentique au moyen de Spec Driven Development, Copilot et Claude"
           ]
         }
       ]

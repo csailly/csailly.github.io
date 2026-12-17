@@ -5,6 +5,15 @@
   },
   "sections": [
     {
+      "label": "Agentique",
+      "items": [
+        "Spec Driven Development",
+        "OpenSpec",
+        "Copilot",
+        "Claude"
+      ]
+    },
+    {
       "label": "Architecture & Patterns",
       "items": [
         "Architecture hexagonale",
@@ -16,11 +25,11 @@
     },
     {
       "label": "Méthodes",
-      "items": ["Méthodes agiles", "Scrum", "BDD", "TDD"]
+      "items": ["Méthodes agiles", "Scrum"]
     },
     {
       "label": "Langages",
-      "items": ["Java", "Javascript", "TypeScript", "Bash / Shell scripting"]
+      "items": ["Java", "JavaScript", "TypeScript", "Bash / Shell scripting"]
     },
     {
       "label": "Tests & Qualité de code",
@@ -60,7 +69,7 @@
       "label": "Environnements",
       "items": [
         "Linux(Debian likes)",
-        "MacOs",
+        "macOS",
         "IntelliJ",
         "Visual Studio Code"
       ]

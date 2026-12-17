@@ -5,6 +5,15 @@
   },
   "sections": [
     {
+      "label": "Agentique",
+      "items": [
+        "Spec Driven Development",
+        "OpenSpec",
+        "Copilot",
+        "Claude"
+      ]
+    },
+    {
       "label": "Architecture & Patterns",
       "items": [
         "Architecture hexagonale",
